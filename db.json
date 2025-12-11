@@ -1,0 +1,133 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Santorini",
+      "country": "Greece",
+      "image": "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=800",
+      "description": "Experience the stunning white-washed buildings and blue-domed churches overlooking the Aegean Sea. Santorini offers breathtaking sunsets, volcanic beaches, and world-clas cuisine.",
+      "packagePrice": 1299
+    },
+    {
+      "id": 2,
+      "name": "Bali",
+      "country": "Indonesia",
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800",
+      "description": "Discover the Island of Gods with its lush rice terraces, ancient temples, pristine beaches, and vibrant culture. Perfect for relaxation and adventure.",
+      "packagePrice": 899
+    },
+    {
+      "id": 3,
+      "name": "Machu Picchu",
+      "country": "Peru",
+      "image": "https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=800",
+      "description": "Explore the ancient Incan citadel set high in the Andes Mountains. A UNESCO World Heritage site offering mystical ruins and spectacular mountain views.",
+      "packagePrice": 1599
+    },
+    {
+      "id": 4,
+      "name": "Dubai",
+      "country": "UAE",
+      "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800",
+      "description": "Experience luxury and innovation in this modern desert metropolis. From the Burj Khalifa to gold souks, Dubai offers unparalleled experiences.",
+      "packagePrice": 1099
+    },
+    {
+      "id": 5,
+      "name": "Maldives",
+      "country": "Maldives",
+      "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800",
+      "description": "Paradise on Earth with crystal-clear waters, overwater bungalows, and pristine coral reefs. Perfect for honeymooners and beach lovers.",
+      "packagePrice": 2199
+    },
+    {
+      "id": 6,
+      "name": "Paris",
+      "country": "France",
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800",
+      "description": "The City of Light awaits with iconic landmarks like the Eiffel Tower, Louvre Museum, and charming cafés along the Seine River.",
+      "packagePrice": 1399
+    }
+  ],
+  "packages": [
+    {
+      "id": 1,
+      "destinationId": 1,
+      "days": 7,
+      "nights": 6,
+      "price": 1299,
+      "activities": [
+        "Sunset Cruise",
+        "Wine Tasting",
+        "Volcano Tour",
+        "Beach Hopping"
+      ]
+    },
+    {
+      "id": 2,
+      "destinationId": 2,
+      "days": 10,
+      "nights": 9,
+      "price": 899,
+      "activities": [
+        "Temple Tours",
+        "Rice Terrace Trek",
+        "Surfing Lessons",
+        "Spa Day",
+        "Cooking Class"
+      ]
+    },
+    {
+      "id": 3,
+      "destinationId": 3,
+      "days": 5,
+      "nights": 4,
+      "price": 1599,
+      "activities": [
+        "Machu Picchu Guided Tour",
+        "Sacred Valley Visit",
+        "Cusco City Tour"
+      ]
+    },
+    {
+      "id": 4,
+      "destinationId": 4,
+      "days": 6,
+      "nights": 5,
+      "price": 1099,
+      "activities": [
+        "Burj Khalifa Visit",
+        "Desert Safari",
+        "Dubai Mall Shopping",
+        "Gold Souk Tour",
+        "Marina Cruise"
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "customerName": "John Smith",
+      "email": "john.smith@email.com",
+      "destination": "Santorini",
+      "members": 2,
+      "date": "2024-06-15"
+    },
+    {
+      "id": 2,
+      "customerName": "Emma Wilson",
+      "email": "emma.w@email.com",
+      "destination": "Bali",
+      "members": 4,
+      "date": "2024-07-20"
+    },
+    {
+      "id": 3,
+      "customerName": "Michael Brown",
+      "email": "m.brown@email.com",
+      "destination": "Maldives",
+      "members": 2,
+      "date": "2024-08-10"
+    }
+  ]
+}
